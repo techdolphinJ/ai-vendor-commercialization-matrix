@@ -23,6 +23,16 @@ This repository is a source-bound comparison of AI-vendor commercialization read
 
 Read the full matrix and its source register in [data/vendor-matrix.md](data/vendor-matrix.md).
 
+## Query it
+
+Query a vendor's complete, source-linked judgment without manually reading the table:
+
+```bash
+python3 query.py minimax
+```
+
+Use `python query.py minimax` instead if `python` is your Python 3 command.
+
 ## How to read one complete vendor judgment
 
 **Google Gemini — a procurement-led, region-sensitive deployment.**
