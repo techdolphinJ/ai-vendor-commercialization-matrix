@@ -25,7 +25,7 @@ Read the full matrix and its source register in [data/vendor-matrix.md](data/ven
 
 ## Query it
 
-Query a vendor's complete, source-linked judgment without manually reading the table:
+Don't read the table — query it. Get any vendor's full, source-linked judgment in one command:
 
 ```bash
 python3 query.py minimax
