@@ -4,6 +4,16 @@
 
 **Decide which commercial setting an AI vendor can credibly support without opening a dozen documentation portals yourself.**
 
+## Installation
+
+```bash
+npx skills add https://github.com/techdolphinJ/ai-vendor-commercialization-matrix --skill ai-vendor-commercialization-matrix
+```
+
+Works with Codex, Kimi Code, Gemini CLI, and other local coding agents. Send this repository's HTTPS URL to an agent and ask it to use the `ai-vendor-commercialization-matrix` skill.
+
+> **Use the full HTTPS URL.** Do not use `techdolphinJ/ai-vendor-commercialization-matrix` shorthand; shorthand can trigger an SSH clone failure.
+
 This repository is a source-bound comparison of AI-vendor commercialization readiness. It separates facts that are often compressed into a single, misleading score: published API pricing, international availability and compliance, developer openness, enterprise delivery evidence, model boundaries, and commercialization signals.
 
 > **Current release:** all eight vendors are documented under the same source-bound structure. An `Officially undisclosed` label is a completed evidence outcome, not an unreviewed placeholder.
