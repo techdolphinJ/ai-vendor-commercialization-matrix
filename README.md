@@ -4,20 +4,20 @@
 
 This repository is a source-bound comparison of AI-vendor commercialization readiness. It separates facts that are often compressed into a single, misleading score: published API pricing, international availability and compliance, developer openness, enterprise delivery evidence, model boundaries, and commercialization signals.
 
-> **Sample release:** MiniMax, Zhipu GLM, and Google Gemini are fully documented. The remaining five vendors are deliberate placeholders until they receive the same source review.
+> **Current release:** all eight vendors are documented under the same source-bound structure. An `Officially undisclosed` label is a completed evidence outcome, not an unreviewed placeholder.
 
 ## What is covered
 
 | Vendor | Main matrix | Commercialization layer | Sample status |
 | --- | --- | --- | --- |
-| Volcano Engine | Not researched in this release | Not researched in this release | Placeholder |
-| Alibaba Qwen | Not researched in this release | Not researched in this release | Placeholder |
-| **MiniMax** | Complete | Complete | Sample |
-| Moonshot AI (Kimi) | Not researched in this release | Not researched in this release | Placeholder |
-| **Zhipu GLM** | Complete | Complete | Sample |
-| OpenAI | Not researched in this release | Not researched in this release | Placeholder |
-| Anthropic | Not researched in this release | Not researched in this release | Placeholder |
-| **Google Gemini** | Complete | Complete | Sample |
+| Volcano Engine | Complete | Complete | Full record |
+| Alibaba Qwen | Complete | Complete | Full record |
+| MiniMax | Complete | Complete | Full record |
+| Moonshot AI (Kimi) | Complete | Complete | Full record |
+| Zhipu GLM | Complete | Complete | Full record |
+| OpenAI | Complete | Complete | Full record |
+| Anthropic | Complete | Complete | Full record |
+| Google Gemini | Complete | Complete | Full record |
 
 Read the full matrix and its source register in [data/vendor-matrix.md](data/vendor-matrix.md).
 
