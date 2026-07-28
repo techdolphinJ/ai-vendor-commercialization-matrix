@@ -1,5 +1,7 @@
 # AI Vendor Commercialization Matrix
 
+> **Related work:** [AI Model Economics](https://github.com/techdolphinJ/ai-model-economics) — a cross-vendor AI cost calculator (22 vendors, 54 SKUs) that refuses to guess missing prices. This matrix answers "which vendor to choose"; that repo answers "what it costs to run."
+
 **Decide which commercial setting an AI vendor can credibly support without opening a dozen documentation portals yourself.**
 
 This repository is a source-bound comparison of AI-vendor commercialization readiness. It separates facts that are often compressed into a single, misleading score: published API pricing, international availability and compliance, developer openness, enterprise delivery evidence, model boundaries, and commercialization signals.
