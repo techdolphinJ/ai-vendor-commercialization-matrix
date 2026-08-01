@@ -1,6 +1,6 @@
 # AI Vendor Commercialization Matrix
 
-> **Related work:** [AI Model Economics](https://github.com/techdolphinJ/ai-model-economics) — a cross-vendor AI cost calculator (22 vendors, 54 SKUs) that refuses to guess missing prices. This matrix answers "which vendor to choose"; that repo answers "what it costs to run."
+> **Related work — the AI go-global toolkit:** [AI Model Economics](https://github.com/techdolphinJ/ai-model-economics) (cost) → [AI Vendor Commercialization Matrix](https://github.com/techdolphinJ/ai-vendor-commercialization-matrix) (vendor selection) → [AI Go Global Compliance Map](https://github.com/techdolphinJ/ai-go-global-compliance-map) (compliance & landing).
 
 **Decide which commercial setting an AI vendor can credibly support without opening a dozen documentation portals yourself.**
 
@@ -75,6 +75,8 @@ Every record follows these rules:
 - Pricing is tied to an exact model and published unit. A vendor that publishes only a blended or non-I/O price is recorded as such; an input/output pair is not invented.
 - Commercialization metrics retain their source grade and scope. Financial-filing figures, corporate announcements, and media reports are never treated as equivalent and are never used for cross-company revenue ranking.
 - Source access date is recorded as **2026-07-28**. Live pricing, regions, and model lifecycles must be rechecked before an external commercial decision.
+
+> Not investment advice. Verify current vendor terms and offerings before any decision.
 
 ## Why this matters
 
