@@ -26,6 +26,8 @@ python3 query.py minimax
 
 `data/vendor-matrix.md` is the sole data source. `query.py` reads its existing evidence cards and separate commercialization layer at runtime; it contains no vendor prices, claims, or URLs of its own.
 
+Source access date for this snapshot is **2026-11-30 (Asia/Taipei)**.
+
 ## Data contract
 
 - Every populated record links to a public primary source where available.
@@ -44,14 +46,17 @@ Data source: data/vendor-matrix.md
 
 PRICING ANCHOR
 - Representative price — Yes
-  MiniMax-M2.7 lists CNY 2.10 input and CNY 8.40 output per 1M tokens.
-  Source: https://platform.minimaxi.com/docs/guides/pricing-paygo
+  MiniMax-M3.1-Flash at CNY 1.00 input / 4.00 output per 1M tokens on the MiniMax China API pay-as-you-go route. Cache reads cost CNY 0.10 per 1M tokens. MiniMax retired its hosted M2.7 model family on 2026-11-18.
+  Source: https://platform.minimax.cn/docs/pricing/overview
+  Source: https://platform.minimax.io/docs/faq/models.md
 
 INTERNATIONAL AVAILABILITY AND COMPLIANCE
 - Overseas availability — Yes
-  The company reports serving users in more than 200 countries and regions, and enterprise customers and developers from more than 100 countries and regions.
-  Source: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202837.pdf
+  MiniMax publishes a separate international API route and rate card. Its interim results report customer and developer use outside China.
+  Source: https://platform.minimax.io/docs/pricing/overview
+  Source: https://file.cdn.minimax.io/public/586c7995-cab1-41b5-9178-c06685b32c88.pdf
 - Regional deployment — Officially undisclosed
-  No public regional deployment matrix was located in the reviewed official materials.
-  Source: —
+  The China and international API routes are documented. A public model-level matrix of inference processing regions was not located.
+  Source: https://platform.minimax.cn/docs/pricing/overview
+  Source: https://platform.minimax.io/docs/pricing/overview
 ```
