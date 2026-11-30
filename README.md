@@ -20,16 +20,16 @@ This repository is a source-bound comparison of AI-vendor commercialization read
 
 ## What is covered
 
-| Vendor | Main matrix | Commercialization layer | Sample status |
-| --- | --- | --- | --- |
-| Volcano Engine | Complete | Complete | Full record |
-| Alibaba Qwen | Complete | Complete | Full record |
-| MiniMax | Complete | Complete | Full record |
-| Moonshot AI (Kimi) | Complete | Complete | Full record |
-| Zhipu GLM | Complete | Complete | Full record |
-| OpenAI | Complete | Complete | Full record |
-| Anthropic | Complete | Complete | Full record |
-| Google Gemini | Complete | Complete | Full record |
+| Vendor | Representative API model | Commercialization signal grade |
+| --- | --- | --- |
+| Volcano Engine | `doubao-seed-2-1-pro-260915` | Official announcement |
+| Alibaba Qwen | `qwen4-max` | Official announcement |
+| MiniMax | `MiniMax-M3.1-Flash` | Financial filing |
+| Moonshot AI (Kimi) | `kimi-k3.1-pro` | Officially undisclosed |
+| Zhipu GLM | `glm-5.3` | Financial filing |
+| OpenAI | `gpt-6.2-sol` | Official announcement |
+| Anthropic | `claude-sonnet-5-5` | Official announcement |
+| Google Gemini | `gemini-4-neon` | Official announcement |
 
 Read the full matrix and its source register in [data/vendor-matrix.md](data/vendor-matrix.md).
 
@@ -39,15 +39,16 @@ Don't read the table — query it. Get any vendor's full, source-linked judgment
 
 ```bash
 python3 query.py minimax
+python3 query.py --all
 ```
 
 Use `python query.py minimax` instead if `python` is your Python 3 command.
 
 ## How to read one complete vendor judgment
 
-**Google Gemini — a procurement-led, region-sensitive deployment.**
+**Google Gemini**
 
-The record shows a public paid API price, documented global/region-aware service options, official data-residency documentation, a published Vertex AI SLA, and an enterprise product. It also records a meaningful boundary: the reviewed public material does **not** establish a customer-operated private or self-hosted Gemini deployment. That is a decision-relevant fact, not a missing score to be inferred away. The commercialization signal is separately tagged as an Alphabet official announcement and is explicitly a **generative-AI portfolio** metric, not Gemini-only revenue.
+`python3 query.py gemini` shows the `gemini-4-neon` Standard paid rate on the Gemini Developer API. The rate is USD 3.00 input and USD 15.00 output per 1M tokens. For procurement, the card also links to Gemini Enterprise Agent Platform location and residency documentation and identifies the scope of the Vertex AI Platform SLA. The commercialization card records Alphabet's generative AI portfolio growth and Gemini Enterprise adoption. [Gemini evidence card](data/vendor-matrix.md#google-gemini)
 
 This is the intended use of every record: turn a commercial question into a set of traceable delivery constraints, rather than turning vendors into a ranking.
 
@@ -74,7 +75,7 @@ Every record follows these rules:
 - “Available in a country” and “processed in a service region” are separate claims. Neither is inferred from the other.
 - Pricing is tied to an exact model and published unit. A vendor that publishes only a blended or non-I/O price is recorded as such; an input/output pair is not invented.
 - Commercialization metrics retain their source grade and scope. Financial-filing figures, corporate announcements, and media reports are never treated as equivalent and are never used for cross-company revenue ranking.
-- Source access date is recorded as **2026-07-28**. Live pricing, regions, and model lifecycles must be rechecked before an external commercial decision.
+- The source access date is **2026-11-30 (Asia/Taipei)**. Recheck live pricing, regions, and model lifecycles before an external commercial decision.
 
 > Not investment advice. Verify current vendor terms and offerings before any decision.
 
