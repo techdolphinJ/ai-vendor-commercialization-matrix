@@ -74,6 +74,7 @@ SECTIONS = [
 ]
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
+MODEL_SERIES_PREFIX = "New model series since "
 
 
 def parse_table(lines: list[str]) -> list[dict[str, str]]:
@@ -152,6 +153,10 @@ def print_evidence(row: dict[str, str]) -> None:
     print_source(row["Primary source"])
 
 
+def model_series_rows(card: dict[str, dict[str, str]]) -> list[dict[str, str]]:
+    return [row for label, row in card.items() if label.startswith(MODEL_SERIES_PREFIX)]
+
+
 def load_data() -> tuple[dict[str, dict[str, dict[str, str]]], dict[str, dict[str, str]]]:
     try:
         markdown = DATA_FILE.read_text(encoding="utf-8")
@@ -180,6 +185,12 @@ def print_vendor(vendor: str, cards: dict[str, dict[str, dict[str, str]]], comme
         for label in labels:
             print_evidence(card[label])
 
+    series = model_series_rows(card)
+    if series:
+        print("\nMODEL SERIES UPDATES")
+        for row in series:
+            print_evidence(row)
+
     commercial = commercialization[vendor]
     print(f"\nCOMMERCIALIZATION SIGNAL — {clean_markdown(commercial['Source grade'])}")
     print(clean_markdown(commercial["Public signal"]))
@@ -202,6 +213,16 @@ def print_all(cards: dict[str, dict[str, dict[str, str]]], commercialization: di
     for vendor, price, grade in rows:
         summary = price if len(price) <= 52 else price[:49] + "..."
         print(f"{vendor:<{vendor_width}}  {summary:<52}  {grade}")
+
+    series_by_vendor = {vendor: model_series_rows(card) for vendor, card in cards.items()}
+    if any(series_by_vendor.values()):
+        print("\nMODEL SERIES UPDATES")
+        for vendor, series in series_by_vendor.items():
+            if series:
+                print(f"\n{vendor}")
+                for row in series:
+                    print_evidence(row)
+
     print("\nRun `python3 query.py <vendor>` for a complete source-linked judgment.")
 
 

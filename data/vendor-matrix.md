@@ -2,6 +2,8 @@
 
 **Source access date:** 2026-11-30 (Asia/Taipei)
 
+**Model series follow-up:** 2026-12-09 (Asia/Taipei). The dated evidence below records the scope of each source.
+
 **Statuses:** `Yes` records an official disclosure within the stated scope. `No` records an explicit official exclusion. `Officially undisclosed` means the review did not locate a public official source establishing the field. An undisclosed field makes no claim about whether an option exists.
 
 ## Main matrix
@@ -42,11 +44,12 @@ Read each signal with its evidence grade, reporting period and scope. Do not use
 | Overseas availability | Yes | MiniMax publishes a separate international API route and rate card. Its interim results report customer and developer use outside China. | [MiniMax international API pricing](https://platform.minimax.io/docs/pricing/overview), [MiniMax 2026 interim financial results](https://file.cdn.minimax.io/public/586c7995-cab1-41b5-9178-c06685b32c88.pdf) |
 | Regional deployment | Officially undisclosed | The China and international API routes are documented. A public model-level matrix of inference processing regions was not located. | [MiniMax China API pricing](https://platform.minimax.cn/docs/pricing/overview), [MiniMax international API pricing](https://platform.minimax.io/docs/pricing/overview) |
 | Data residency / compliance | Officially undisclosed | No selectable residency commitment or named service-specific compliance certification was located for this model on the reviewed China API route. | [MiniMax China API pricing](https://platform.minimax.cn/docs/pricing/overview) |
-| Open ecosystem | Yes | MiniMax publishes model API integration examples and an official MCP guide. | [MiniMax hosted text generation](https://platform.minimax.cn/docs/guides/text-generation), [MiniMax MCP guide](https://platform.minimax.cn/docs/guides/mcp-guide) |
+| Open ecosystem | Yes | MiniMax publishes model API integration examples and an official MCP guide. The MiniMax-M4 repository links to the hosted text generation guide (accessed 2026-12-09). | [MiniMax hosted text generation](https://platform.minimax.cn/docs/guides/text-generation), [MiniMax MCP guide](https://platform.minimax.cn/docs/guides/mcp-guide), [MiniMax-M4 official repository](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/README.md) |
 | Official SLA | Officially undisclosed | The reviewed MiniMax pricing and model documentation did not publish a measurable uptime or service-credit commitment for the selected API route. | [MiniMax China API pricing](https://platform.minimax.cn/docs/pricing/overview), [MiniMax API model list and retirement notice](https://platform.minimax.io/docs/faq/models.md) |
-| Private / local deployment | Yes (experimental) | MiniMax publishes the `MiniMax-M3.1-Flash` weights and an experimental SGLang self-hosting guide. The guide identifies hardware and runtime limitations separately from the hosted model specifications. | [MiniMax self-hosting guide](https://platform.minimax.io/docs/guides/local-deploy-m3-1-flash.md) |
+| Private / local deployment | Yes (experimental, M3.1-Flash) | MiniMax publishes the `MiniMax-M3.1-Flash` weights and an experimental SGLang self-hosting guide. The guide identifies hardware and runtime limitations separately from the hosted model specifications. The MiniMax-M4 repository says its weights are forthcoming (accessed 2026-12-09). M4 local deployment is `pending_official_source`. | [MiniMax self-hosting guide](https://platform.minimax.io/docs/guides/local-deploy-m3-1-flash.md), [MiniMax-M4 weight release status](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/README.md) |
 | Enterprise offering / case | Yes | MiniMax documents an enterprise-facing Open Platform in its interim financial results. | [MiniMax 2026 interim financial results](https://file.cdn.minimax.io/public/586c7995-cab1-41b5-9178-c06685b32c88.pdf) |
 | Capability boundary | Yes | The hosted `MiniMax-M3.1-Flash` model supports native multimodal input and a 1,000,000-token context window. The model documentation lists tool calling and adjustable reasoning effort. | [MiniMax hosted text generation](https://platform.minimax.cn/docs/guides/text-generation) |
+| New model series since 2026-11-30 | Yes (technical report) | MiniMax published the `MiniMax-M4` technical report on 2026-12-03. The public API launch date is `pending_official_source`. Accessed 2026-12-09. | [MiniMax-M4 technical report publication](https://github.com/MiniMax-AI/MiniMax-M4/commit/834ee3a9b3e95d3412c7429e762e7474cf3809ee) |
 
 ### Zhipu GLM
 
@@ -61,6 +64,7 @@ Read each signal with its evidence grade, reporting period and scope. Do not use
 | Private / local deployment | Yes (open weights) | Zhipu publishes GLM-5.3 weights and customer-operated serving guidance in the GLM-5 repository. | [Z.ai GLM-5 official repository](https://github.com/zai-org/GLM-5) |
 | Enterprise offering / case | Yes | Zhipu identifies enterprise-grade general large-model services as a business line in its results filing. | [Zhipu 2025 annual report](https://www.zhipuai.cn/investor_relations/2025-annual-report.pdf) |
 | Capability boundary | Yes | `glm-5.3` has text input and output, a 1M-token context window, and a 128K-token maximum output. The API documents selectable reasoning effort. | [Z.ai GLM-5.3 model guide](https://docs.z.ai/guides/llm/glm-5.3) |
+| New model series since 2026-11-30 | Yes (client configuration) | ZCode's 2026-12-02 maintenance entry documents the `GLM-5.4` request ID and its restoration in the BigModel and Z.ai pay-as-you-go client templates. The public API launch date is `pending_official_source`. Accessed 2026-12-09. | [ZCode GLM-5.4 maintenance notes](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/builtin-provider-maintenance/glm-5-4.md) |
 
 ### Google Gemini
 
@@ -103,6 +107,7 @@ Read each signal with its evidence grade, reporting period and scope. Do not use
 | Private / local deployment | Officially undisclosed | Model Studio documents dedicated hosted inference with resource isolation. Customer-operated deployment for `qwen4-max` was not established in the reviewed documentation. | [Model Studio dedicated deployments](https://help.aliyun.com/en/model-studio/model-deployment-introduction), [Model Studio text generation models](https://help.aliyun.com/en/model-studio/text-generation-model/) |
 | Enterprise offering / case | Yes | Model Studio documents dedicated inference services for high-concurrency and low-latency workloads, with resource isolation. | [Model Studio dedicated deployments](https://help.aliyun.com/en/model-studio/model-deployment-introduction) |
 | Capability boundary | Yes | `qwen4-max` accepts text, images, and video and produces text. Model Studio lists a 1M-token context window, function calling, and structured output. | [Model Studio text generation models](https://help.aliyun.com/en/model-studio/text-generation-model/) |
+| New model series since 2026-11-30 | Yes (model weights) | Qwen published the `qwen4-35b-a3b` weights as Qwen4-35B-A3B on 2026-12-04. The Model Studio API launch date is `pending_official_source`. Accessed 2026-12-09. | [Qwen4 release notes and weights](https://github.com/QwenLM/Qwen4/blob/main/README.md#news) |
 
 ### Moonshot AI (Kimi)
 
