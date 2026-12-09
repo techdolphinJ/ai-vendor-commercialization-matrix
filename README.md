@@ -33,6 +33,8 @@ This repository is a source-bound comparison of AI-vendor commercialization read
 
 Read the full matrix and its source register in [data/vendor-matrix.md](data/vendor-matrix.md).
 
+The 2026-12-09 follow-up adds evidence for `GLM-5.4`, `MiniMax-M4`, and `qwen4-35b-a3b` to their existing vendor cards. Both query modes show these dated additions.
+
 ## Query it
 
 Don't read the table — query it. Get any vendor's full, source-linked judgment in one command:
@@ -75,7 +77,7 @@ Every record follows these rules:
 - “Available in a country” and “processed in a service region” are separate claims. Neither is inferred from the other.
 - Pricing is tied to an exact model and published unit. A vendor that publishes only a blended or non-I/O price is recorded as such; an input/output pair is not invented.
 - Commercialization metrics retain their source grade and scope. Financial-filing figures, corporate announcements, and media reports are never treated as equivalent and are never used for cross-company revenue ranking.
-- The source access date is **2026-11-30 (Asia/Taipei)**. Recheck live pricing, regions, and model lifecycles before an external commercial decision.
+- The baseline source access date is **2026-11-30 (Asia/Taipei)**. The model series evidence and the M4 weight status were checked on **2026-12-09 (Asia/Taipei)**. The dated entries use `pending_official_source` for API launch dates and deployment details awaiting verification.
 
 > Not investment advice. Verify current vendor terms and offerings before any decision.
 
