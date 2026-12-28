@@ -26,7 +26,7 @@ python3 query.py minimax
 
 `data/vendor-matrix.md` is the sole data source. `query.py` reads its existing evidence cards and separate commercialization layer at runtime; it contains no vendor prices, claims, or URLs of its own.
 
-Source access date for this snapshot is **2026-11-30 (Asia/Taipei)**.
+The baseline source access date is **2026-11-30 (Asia/Taipei)**. The **2026-12-09 (Asia/Taipei)** follow-up adds evidence for `GLM-5.4`, `MiniMax-M4`, and `qwen4-35b-a3b` to their vendor cards and to both query modes. Fields awaiting verification in those additions use `pending_official_source`.
 
 ## Data contract
 
